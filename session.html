@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>강의안 · 생성형 AI 활용 홍보콘텐츠 제작</title>
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+<header class="session-header">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">← 목차로</a></div>
+    <span class="part-tag" id="part-tag"></span>
+    <h1 id="session-title"></h1>
+    <p class="lead" id="session-desc"></p>
+    <div class="objectives">
+      <p class="label">학습 목표</p>
+      <ul id="objectives-list"></ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <nav class="toc-nav" id="toc-nav"></nav>
+    <div id="session-content"></div>
+    <div class="session-nav" id="session-nav"></div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    심농교육원 · 생성형 AI 활용 홍보콘텐츠 제작 강의안
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/script.js"></script>
+<script>window.LectureHub.renderSession();</script>
+</body>
+</html>
